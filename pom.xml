@@ -1,0 +1,44 @@
+package com.pickleco.data;
+
+import com.pickleco.model.Product;
+
+import java.util.List;
+
+public class ProductData {
+
+    public static List<Product> all() {
+        return List.of(
+            new Product(1, "Kosher Dill Spears", "Dill",
+                "Classic garlic-and-dill brine, fermented for 14 days for a deep, salty crunch.",
+                7.50, "#6B8F3D", 0),
+
+            new Product(2, "Whole Kosher Dills", "Dill",
+                "Whole cucumbers packed tight in our house dill brine. The deli standard.",
+                8.00, "#5C7E33", 0),
+
+            new Product(3, "Bread & Butter Chips", "Sweet",
+                "Sliced thin and brined sweet with mustard seed and turmeric.",
+                7.00, "#D9A02B", 0),
+
+            new Product(4, "Sweet Gherkins", "Sweet",
+                "Baby cucumbers in a spiced sweet brine. A lunchbox favorite.",
+                7.25, "#E2B53A", 0),
+
+            new Product(5, "Spicy Fermented Dills", "Spicy",
+                "Naturally fermented with whole chili peppers for slow-building heat.",
+                8.50, "#B5481E", 2),
+
+            new Product(6, "Pickled Jalapeños", "Spicy",
+                "Sharp vinegar brine with fresh jalapeño rings. Built for sandwiches.",
+                6.75, "#C0571F", 3),
+
+            new Product(7, "Bloody Mary Brine", "Specialty",
+                "Our dill brine spiked with horseradish and cracked pepper, bottled solo.",
+                9.00, "#8C3B2E", 1),
+
+            new Product(8, "Smoked Garlic Dills", "Specialty",
+                "Cold-smoked garlic folded into a long-ferment dill brine.",
+                9.50, "#4F6B36", 1)
+        );
+    }
+}
